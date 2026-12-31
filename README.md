@@ -7,7 +7,7 @@
 <a href="mailto:riyaz312005@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://github.com/riyaz312005"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Data+Analyst+%7C+Fresher;SQL+%2B+Python+%2B+Power+BI+%2B+Tableau;Built+Real-Time+ML+%2B+Analytics+Pipelines;Turning+Raw+Data+Into+Decisions" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Data+Analyst+%7C+Fresher;SQL+%2B+Python+%2B+Power+BI+%2B+Tableau;Retail%2C+HR+%26+Real-Time+Traffic+Analytics;Turning+Raw+Data+Into+Decisions" alt="Typing SVG" />
 
 </div>
 
@@ -32,9 +32,10 @@ class MohamedRiyaz:
             "cloud_db": ["AWS EC2", "PostgreSQL", "Firebase"]
         }
 
-        self.currently_learning = [
-            "Advanced SQL & Query Optimization",
-            "Cloud Data Warehousing"
+        self.focus_areas = [
+            "EDA & Data Cleaning",
+            "KPI Dashboards & Business Reporting",
+            "Retail, HR & Real-Time Traffic Analytics"
         ]
 
         self.fun_fact = "Presented my ML project at a student conference!"
@@ -70,13 +71,14 @@ print(me.motto())
 <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white"/>
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white"/>
 </p>
 
-**Machine Learning**
+**Machine Learning & Computer Vision**
 <p align="left">
 <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
 <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white"/>
-<img src="https://img.shields.io/badge/YOLOv11-111F68?style=flat-square&logo=yolo&logoColor=white"/>
+<img src="https://img.shields.io/badge/YOLOv8--11-111F68?style=flat-square&logo=yolo&logoColor=white"/>
 </p>
 
 **Cloud, DevOps & Databases**
@@ -84,9 +86,10 @@ print(me.motto())
 <img src="https://img.shields.io/badge/AWS_EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=white"/>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
 <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
+<img src="https://img.shields.io/badge/Firebase_Hosting-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
 <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
 <img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white"/>
+<img src="https://img.shields.io/badge/Arduino_UNO-00979D?style=flat-square&logo=arduino&logoColor=white"/>
 </p>
 
 **Tools**
@@ -136,7 +139,7 @@ print(me.motto())
 ### 💼 Work Experience
 
 <details>
-<summary><b>Python Intern @ Fantasy Solution</b> — Jun 2025 · Remote</summary>
+<summary><b>Python Intern @ Fantasy Solution</b> — Jun – Jul 2025 · Remote</summary>
 <br>
 
 > `Python` `Data Structures` `Automation`
@@ -148,7 +151,7 @@ print(me.motto())
 </details>
 
 <details>
-<summary><b>Python for Data Science Intern @ IPCS Global</b> — Jul 2024 · Chennai, India</summary>
+<summary><b>Python for Data Science Intern @ IPCS Global</b> — Jun – Jul 2024 · Chennai, India</summary>
 <br>
 
 > `Python` `Pandas` `NumPy` `Matplotlib`
@@ -161,7 +164,7 @@ print(me.motto())
 </details>
 
 <details>
-<summary><b>Web Development Intern @ Vebbox</b> — Jun 2023 · Kumbakonam, India</summary>
+<summary><b>Web Development Intern @ Vebbox</b> — Jun – Jul 2023 · Kumbakonam, India</summary>
 <br>
 
 > `HTML` `CSS` `JavaScript`
@@ -179,15 +182,18 @@ print(me.motto())
 
 | Project | Stack | Highlights |
 |---|---|---|
-| **[Smart Traffic Management System](https://github.com/riyaz312005)** | Python · Flask · PostgreSQL · AWS EC2 · YOLOv11 | Real-time pipeline storing data every 4s to PostgreSQL on AWS · Flask dashboard with 8 REST API endpoints · 4 concurrent live video streams processed on NVIDIA T4 GPU |
+| **[E-Commerce Sales Analysis](https://github.com/riyaz312005)** | Python · Pandas · NumPy · Excel · Power BI | Cleaned 541,909 retail transactions to 531,172 valid records analyzing £9.77M in net revenue · Verified sales trends, customer behavior & seasonality with Excel PivotTables and Power BI KPIs |
+| **[Employee Attrition & Workforce Analytics](https://github.com/riyaz312005)** | Python · Pandas · NumPy · Matplotlib · Seaborn · Power BI | Analyzed 1,470 employee records revealing a 16.1% overall attrition rate · Identified high-risk groups, developed retention recommendations & exported clean data for Power BI |
+| **[Smart Traffic Management System](https://github.com/riyaz312005)** | Python · Flask · PostgreSQL · AWS EC2 · YOLOv11 | Real-time pipeline storing vehicle counts, detection metrics (precision, recall, F1) & system actions every 4s in PostgreSQL on AWS · Flask dashboard with 8 REST API endpoints · 4 concurrent streams on NVIDIA T4 GPU |
 | **[Sales Dashboard](https://github.com/riyaz312005)** | Tableau · Power BI · Excel | Interactive dashboards with dynamic filters for KPI monitoring · Converted raw sales data into actionable visual reports |
-| **[RB Car Consulting](https://github.com/riyaz312005)** | Firebase · JavaScript · HTML/CSS | Two-site Firebase platform: customer browsing site + owner inventory/lead dashboard · Live hosting on Firebase |
+| **[RB Car Consulting](https://github.com/riyaz312005)** | Firebase · JavaScript · HTML/CSS | Two-site Firebase platform: customer browsing site (Firebase Hosting) + owner inventory/lead dashboard |
+| **[Image Classification – Deep Learning](https://github.com/riyaz312005)** | TensorFlow · Keras | Built a CNN-based image classifier with hands-on model evaluation and performance metrics |
 
 </div>
 
 ---
 
-### 🏅 Achievements
+### 🏅 Achievements & Certifications
 
 <div align="center">
 
@@ -195,10 +201,16 @@ print(me.motto())
 |---|---|---|
 | 🎤 | Conference Presentation | Presented the Smart Traffic Management System's design & model performance to a technical audience |
 | ⚡ | Real-Time Data Pipeline | Built a live pipeline storing traffic analytics to PostgreSQL on AWS every 4 seconds |
-| 🧠 | CNN Image Classifier | Built and evaluated a CNN-based image classifier using TensorFlow/Keras |
+| 📊 | BI & Analytics Dashboards | Developed interactive dashboards in Power BI, Tableau & Excel to track KPIs and business insights |
 | 🥇 | Top Performer | Data Science with AI — Internshala Trainings |
 
 </div>
+
+**Certifications**
+- **Data Science with AI** — Internshala Trainings
+- **Python Intern** — Fantasy Solution
+- **Python for Data Science Intern** — IPCS Global
+- **Web Development Fundamentals Intern** — Vebbox
 
 ---
 
@@ -206,9 +218,9 @@ print(me.motto())
 
 <div align="center">
 
-| Degree | Institution | Year | Score |
-|---|---|---|---|
-| B.Tech — CSE (Data Science) | Periyar Maniammai Institute of Science & Technology | 2022 – 2026 | CGPA: 7.4/10 |
+| Degree | Institution | Location | Year | Score |
+|---|---|---|---|---|
+| B.Tech — CSE (Data Science) | Periyar Maniammai Institute of Science & Technology | Thanjavur, India | 2022 – 2026 | CGPA: 7.4/10 |
 
 </div>
 
